@@ -88,7 +88,7 @@ app.post("/register", wrapAsync(async (req, res) => {
   res.redirect("/login");
 }));
 
-app.post("/logout", (req, res) => {
+app.get("/logout", (req, res) => {
   req.session.destroy(() => res.redirect("/"));
 });
 
