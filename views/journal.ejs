@@ -1,0 +1,18 @@
+<%- include("layout", { body: `
+  <h1 class="text-2xl mb-4">My Journal</h1>
+  <form method="POST" action="/journal" class="mb-4">
+    <textarea name="text" class="w-full border p-2" placeholder="Write something..."></textarea>
+    <button class="mt-2 bg-green-500 text-white px-4 py-2 rounded">Add Entry</button>
+  </form>
+
+  <ul>
+    ${entries.map(e => `
+      <li class="p-3 border mb-2 rounded">
+        <p>${e.text}</p>
+        <small>${new Date(e.date).toLocaleString()}</small>
+      </li>
+    `).join("")}
+  </ul>
+
+  <a href="/logout" class="text-red-500">Logout</a>
+` }) %>

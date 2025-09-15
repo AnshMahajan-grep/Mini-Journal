@@ -1,0 +1,8 @@
+<%- include("layout", { body: `
+  <h2 class="text-xl mb-3">Login</h2>
+  <form method="POST" action="/login">
+    <input class="border p-2 w-full mb-2" name="username" placeholder="Username">
+    <input type="password" class="border p-2 w-full mb-2" name="password" placeholder="Password">
+    <button class="bg-blue-500 text-white px-4 py-2 rounded">Login</button>
+  </form>
+` }) %>
